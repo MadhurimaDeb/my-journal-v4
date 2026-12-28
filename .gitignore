@@ -1,0 +1,11 @@
+.local-data/
+.test-journal-*/
+dist/
+node_modules/
+.env
+.env.*
+*.sqlite*
+*.zip
+*.log
+.DS_Store
+My-Journal-*.json
